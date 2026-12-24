@@ -1,0 +1,5 @@
+*.o
+*.class
+*.exe
+__pycache__/
+build/
