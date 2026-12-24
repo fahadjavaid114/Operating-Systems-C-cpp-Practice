@@ -17,7 +17,15 @@ Coursework exercises from Operating Systems, developed during undergraduate stud
 
 Each source file is a standalone program rather than part of a single application. The published Bash student-management and OS Simulator projects are separate.
 
-## Build
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Operating-Systems-C-cpp-Practice.git
+cd Operating-Systems-C-cpp-Practice
+```
+
 
 Use Linux or WSL with GCC/G++ (POSIX thread and process APIs). For example:
 
@@ -26,7 +34,7 @@ gcc -std=gnu11 -pthread labs/06/exercise-01.c -o /tmp/os-practice
 g++ -std=c++17 -pthread assignments/05/exercise-01.cpp -o /tmp/os-scheduling
 ```
 
-Some exercises require input or demonstrate scheduling and synchronization behavior. Run in a disposable environment rather than on a production host. A retained Windows-specific pause call may not work on Linux.
+After reviewing an exercise, execute its compiled binary in an isolated practice environment, for example `/tmp/os-practice`. Some exercises require input or demonstrate scheduling and synchronization behavior. Run in a disposable environment rather than on a production host. A retained Windows-specific pause call may not work on Linux.
 
 The optional Java exercises require a JDK; compile each with `javac` using its original class filename.
 
